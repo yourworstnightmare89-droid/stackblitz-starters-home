@@ -1,0 +1,51 @@
+html{
+  height: 100%
+  width: 100%
+}
+
+header img{ 
+  width: 100px;
+}
+
+header text{
+  color:#00231c;
+  font-size: 40px;
+  font-family: 'Trebuchet MS';
+  font-weight: bold;
+}
+
+#button{
+  background-color: #e0d2bd
+}
+
+table head{
+  
+}
+
+nav ul { 
+  list-style-type: none;
+  background-color: #790d1d;
+  padding-left: 0px;
+}
+
+nav ul li {
+  display: inline
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: arial;
+  color: #e0d2bd;
+}
+
+
+nav ul li :hover {
+  background-color: #e0d2bd;
+  color: #79512e;
+}
+
+
+
